@@ -1,0 +1,5 @@
+{
+  "_comment": "Copy this file to testnet_keys.json and paste in your Binance TESTNET keys (from https://testnet.binance.vision). These are fake-money keys, but still never share them or commit them anywhere.",
+  "api_key": "PASTE_YOUR_TESTNET_API_KEY_HERE",
+  "api_secret": "PASTE_YOUR_TESTNET_API_SECRET_HERE"
+}

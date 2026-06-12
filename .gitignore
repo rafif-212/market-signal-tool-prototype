@@ -1,0 +1,12 @@
+# Secrets — NEVER commit real keys (even testnet ones, as a habit)
+testnet_keys.json
+
+# Python virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
